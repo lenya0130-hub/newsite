@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой Креативный Сайт</title>
+  <!-- Подключаем шрифты Google Fonts для красоты -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <style>
+    /* Обнуляем базовые отступы */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* Основная карточка сайта */
+    .site-card {
+      max-width: 800px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 50px 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+      transition: all 0.2s ease;
+      border: 1px solid rgba(226, 232, 240, 0.6);
+    }
+
+    /* Шапка */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .nav a {
+      color: #475569;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      font-size: 16px;
+      transition: color 0.2s;
+    }
+
+    .nav a:hover {
+      color: #3b82f6;
+    }
+
+    /* Главный блок */
+    .hero {
+      margin-bottom: 45px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #475569;
+      max-width: 500px;
+    }
+
+    /* Кнопка */
+    .btn {
+      display: inline-block;
+      background: #0f172a;
+      color: white;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 60px;
+      text-decoration: none;
+      margin-top: 10px;
+      transition: background 0.2s, transform 0.1s;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #1e293b;
+      transform: translateY(-2px);
+    }
+
+    /* Сетка функций */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin: 40px 0 30px;
+    }
+
+    .feature-item {
+      background: #f1f5f9;
+      padding: 22px 18px;
+      border-radius: 20px;
+      text-align: center;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .feature-item:hover {
+      background: #e2e8f0;
+      transform: scale(1.02);
+    }
+
+    .feature-item h3 {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .feature-item p {
+      font-size: 14px;
+      color: #475569;
+    }
+
+    /* Нижний колонтитул */
+    .footer {
+      margin-top: 40px;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    .social a {
+      color: #64748b;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: 500;
+    }
+
+    .social a:hover {
+      color: #0f172a;
+    }
+
+    /* Адаптивность для телефонов */
+    @media (max-width: 550px) {
+      .site-card {
+        padding: 30px 20px;
+      }
+      .hero h1 {
+        font-size: 30px;
+      }
+      .nav a {
+        margin-left: 15px;
+        font-size: 14px;
+      }
+      .header {
+        margin-bottom: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="site-card">
+    <!-- Шапка сайта -->
+    <div class="header">
+      <div class="logo">✦ Creativio</div>
+      <div class="nav">
+        <!-- Ссылка "Услуги" ведет на profi.ru -->
+        <a href="https://profi.ru/artist/animatory-na-detskij-prazdnik/viezd/?utm_source=yandex_cpc&utm_medium=cpc&utm_campaign=701308717.profi_search_russia_longtail_dmp&utm_term=205689682107.1896029822674997533&utm_content=dynamic_places_2_---autotargeting_yandex.ru&etext=&yclid=1175320740692754431">Услуги</a>
+        <!-- Ссылка "Проекты" ведет на статью vc.ru -->
+        <a href="https://vc.ru/flood/2659644-600-000-stranits-epshteyna">Проекты</a>
+        <!-- Ссылка "Контакты" теперь ведет на Whitehouse.gov -->
+        <a href="https://www.whitehouse.gov/contact/">Контакты</a>
+      </div>
+    </div>
+
+    <!-- Главный текст с обновленным содержимым -->
+    <div class="hero">
+      <h1>чужих <span>детей не бывает</span></h1>
+      <p>ваш Donald J Trump & J Epstein</p>
+      <!-- Кнопка "Обсудить проект" теперь ведет на Whitehouse.gov -->
+      <a href="https://www.whitehouse.gov/contact/" class="btn">Обсудить проект</a>
+    </div>
+
+    <!-- Блок с преимуществами -->
+    <div class="features">
+      <div class="feature-item">
+        <h3>🚀 Скорость</h3>
+        <p>Запуск от 3 дней</p>
+      </div>
+      <div class="feature-item">
+        <h3>🎨 Дизайн</h3>
+        <p>Уникальный стиль</p>
+      </div>
+      <div class="feature-item">
+        <h3>📱 Адаптив</h3>
+        <p>Работает на всех экранах</p>
+      </div>
+    </div>
+
+    <!-- Подвал -->
+    <div class="footer">
+      <span>© 2026 Creativio</span>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">Telegram</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
